@@ -1,0 +1,25 @@
+{
+  "name": "Ambiente R",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/rocker-org/devcontainer-features/r-rig:1": {
+      "version": "release",
+      "installRadian": true,
+      "installDevTools": true,
+      "installREnv": true,
+      "vscodeRSupport": "full"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r"
+      ],
+      "settings": {
+        "r.bracketedPaste": true,
+        "r.plot.backend": "httpgd",
+        "r.consolePath": "radian"
+      }
+    }
+  }
+}
